@@ -9,7 +9,7 @@ const char* password = "soulabubonica";
 const char* serverName = "http:// 10.134.109.143:3000/api/sensor"; // IP do PC na mesma rede
 
 // ---------- SENSOR ----------
-const int sensorPin = 34;  // pino AO do sensor capacitivo
+const int sensorPin = 32;  // pino AO do sensor capacitivo
 
 void setup() {
   Serial.begin(115200);
